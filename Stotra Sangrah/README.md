@@ -8,6 +8,7 @@ A collection of stotras (devotional hymns) attributed to Adi Shankaracharya, in 
 |---|---|---|
 | `ಗಣೇಶ ಪಂಚರತ್ನಮ್.txt` | Ganesha Pancharatnam (ಗಣೇಶ ಪಂಚರತ್ನಮ್) | 5 verses and a phalashruti |
 | `ಗಣೇಶ ಭುಜಂಗಮ್.txt` | Ganesha Bhujangam (ಗಣೇಶ ಭುಜಂಗಮ್) | 9 verses |
+| `ಗಣಪತಿ ಸ್ತೋತ್ರಮ್.txt` | Ganesha Stotram (ಗಣಪತಿ ಸ್ತೋತ್ರಮ್) | 5 verses |
 
 Both texts are hymns to Lord Ganesha and end with the line "ಸಂಪೂರ್ಣಂ" (complete).
 
